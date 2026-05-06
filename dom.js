@@ -24,6 +24,12 @@
 // console.log("End");
 // const timeoutID = setTimeout(() => console.log("This will not execute"), 1000); 
 // clearTimeout(timeoutID);
+// test change
+const x = 10;
+const y = 20;
+const sum = x + y;
+console.log(`The sum of ${x} and ${y} is: ${sum}`);
+
 
 let counter = 0; 
 const intervalID = setInterval(() => { 
