@@ -1,0 +1,27 @@
+<form id="myForm">
+  <input type="text" name="field1" placeholder="Enter text">
+  <button type="button" id="addField">Add Field</button>
+</form>
+<script>
+// Selecting the form (parent element)
+const form = document.getElementById('myForm');
+
+// Event Delegation: Listen for input events on the form
+form.addEventListener('input', function(event) {
+    if (event.target.tagName === 'INPUT') {
+        console.log(`You typed: ${event.target.value}`);
+    }
+});
+
+// Add new input fields dynamically
+document.getElementById('addField').addEventListener('click', () => {
+    const newInput = document.createElement('input');
+    newInput.type = 'text';
+    newInput.placeholder = 'New field';
+    form.appendChild(newInput);
+});
+</script>
+<!--
+ This script listens for input events on the form and logs the value of the input field
+ when the user types. It also allows adding new input fields dynamically.
+ -->

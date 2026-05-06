@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+   <button> <i class="fa-solid fa-thumbs-up"></i>up</button>
+    <script>
+//  let myfunc=
+//  function functionName(parameter1, parameter2, parameter3) {
+    
+//     console.log(parameter1);
+//     console.log(parameter2);
+//     console.log(parameter3);
+//     return console.log("the add is "+(parameter1+parameter2+parameter3));
+    
+//   }
+
+//    functionName(1, "saranya", 3) ;
+
+// console.log(myfunc(5,10));
+
+
+// function myFunction(x, y =10) {
+//     return x + y;
+// }
+//  console.log( myFunction(5));
+//    myFunction(5)
+// (function (a, b) { 
+// 		console.log(a + b); 
+// 		})(10, 20);  
+    //  (a => console.log(a ** 2))(10);
+    // var s = a => a ** 2 ;  console.log("the power is "+s(10)); // 100 
+
+    //?generator function
+    // function* generateNumbers() {
+	// 	yield 1;
+    //     yield 2;
+	// 	yield 3;
+	// }
+
+	// let serial = generateNumbers();
+	// console.log(serial.next().value)
+	// console.log(serial.next().value)
+    // console.log(serial.next().value)
+
+    //?nested function
+
+    // function Bank(){ 
+    //                    var accountNo = 123; 
+	//        var holderName = "Akshay Thakur"; 
+    //                    var balance = 50000; 
+    //                    function Deposit(){ 
+    //                    	var amount = Number(prompt("Enter amount:")); 
+	// 	return amount + balance; 
+	//          } 
+	//     return Deposit; 
+	// } 
+	// console.log(Bank()());
+    //?
+//     const fruits = ["Ram", "Hari", "Sita", "Bishal"];
+// var a=fruits.at(2)
+// console.log(a);
+// Sita 
+// const fruits = ["Ram", "Hari", "Sita", "Bishal"];
+
+// console.log(fruits[0]);
+// const fruits = ["Ram", "Hari", "Sita", "Bishal"]
+// let a = fruits.join();
+// console.log(a);
+
+// Ram,Hari,Sita,Bishal // output
+// var ar = [10,20,100,7,500];
+// console.log(ar); 		 // [10,20,100,7,500] 
+// console.log(ar.sort());
+
+// console.log(ar.sort( (a,b) => a-b )); 
+		//output: [7,10,20,100,500] 
+// console.log(ar.sort( (a,b) => b-a )); 
+		//output: [500,100,20,10,7] 
+
+
+//         const fruits = ["Ram", "Hari", "Sita", "Bishal"];
+//         console.log(typeof(fruits));
+        
+// console.log(Array.isArray(fruits));
+ 	// true
+    //  const arr = [1,2,3,5,8];
+    //  	var a=arr.forEach((value)=>{
+    //        console.log(value<5);
+    //        console.log(value);
+           
+            
+	// console.log(value);     
+    // console.log(index);
+   
+	// })
+    
+    // console.log(arr);
+    
+    //?filter
+    // var marks = [90 , 78 , 81 , 12 , 35 , 61]; 
+	// console.log(marks.filter( i => i > 40))
+    //     console.log(marks);
+   //?map
+//    var sal = [5000 , 6000 , 4000 , 7500 , 8000]; 
+// 	console.log( 
+// 		sal.map( i => i + 500 )) 
+//         console.log(sal);
+        
+	// Output: [ 5500 , 6500 , 4500 , 8000 , 8500 ] 
+
+    
+        
+              
+	// output: [90 , 78 , 81 , 61]
+//?object
+// let obj = { 
+// 	sname: "Naveen", 
+// 	course: "Java", 
+// 	fee: 30, 
+// 	47: "fav Biker", 
+// 	}; 
+// 	console.log(obj); 
+//     console.log(obj.sname); 
+// 		console.log(obj.course); 
+// 		console.log(obj.fee); 
+// 		// console.log(obj.47); //! Returns error  (We can not access numeric key)
+//         console.log(obj); 
+// 		console.log(obj["sname"]); 
+// 		console.log(obj["course"]);
+// 		console.log(obj["fee"]); 
+// 		console.log(obj["47"]); 
+// 		console.log(obj[47]); 
+//         obj.sname = "Atul"; 
+// 	obj.course = "java Full Stack"; 
+// 	console.log(obj); 
+
+//     delete obj.course; 
+// 	console.log(obj); 
+
+// let obj1 = { sname: "Amisha Raj", age: 20 }; 
+// let obj2 = { branch: "CSE", degree: "Btech" };
+// let obj3 = { year: 4, cgpa: 8.2};  
+// // console.log((Object.assign(obj1, obj2, obj3)));
+
+
+// let mergedObj = Object.assign({}, obj1, obj2, obj3); 
+// console.log(obj1);
+// console.log(mergedObj);
+// let otp = (Math.floor(Math.random() * 8999)+1000);
+// 	console.log(otp)
+//     console.log(Math.random()); 
+// 	console.log(Math.trunc(Math.random() * 10000));
+var date = new Date(); 
+console.log(date); 
+console.log(date.getFullYear());
+//  console.log(date.getMonth()); 
+console.log(date.setMonth(6));
+ console.log(date.getDate()); 
+ console.log(date.getTime()); 
+ console.log(date.getHours());
+  console.log(date.getMinutes()); 
+  console.log(date.getSeconds()); 
+  console.log(date.getMilliseconds());
+
+  var date = new Date("2024 may 21, 22:45:45:4568"); console.log(date); 	//It will return custom date date.setFullYear(2029); 
+console.log(date.setMonth(6));
+console.log(date.setHours(12));
+
+console.log(date.setMinutes(20));
+
+console.log(date.setSeconds(58));
+
+console.log(date.setMilliseconds(300));
+
+console.log(date); 
+
+    </script>
+</body>
+</html>
